@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediMuse Login Shell</title>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">BioDAW SDK Sample</p>
+        <h1>MediMuse Login Shell</h1>
+        <p class="subcopy">
+          Minimal Vite shell for Keycloak authentication and Medimuse API access.
+        </p>
+      </div>
+      <div class="auth-actions">
+        <button id="loginBtn" class="primary">Login / Register</button>
+        <button id="logoutBtn" class="secondary" hidden>Logout</button>
+      </div>
+    </header>
+
+    <main class="panel-grid">
+      <section class="panel">
+        <h2>Authentication</h2>
+        <p id="authStatus">Initializing Keycloak…</p>
+        <dl class="details">
+          <div>
+            <dt>User</dt>
+            <dd id="userDisplay">Public user</dd>
+          </div>
+          <div>
+            <dt>License</dt>
+            <dd id="licenseDisplay">Unlicensed</dd>
+          </div>
+          <div>
+            <dt>Session Id</dt>
+            <dd id="sessionDisplay">Not created</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="panel">
+        <h2>Medimuse Actions</h2>
+        <div class="button-row">
+          <button id="createSessionBtn" class="primary" disabled>Create Session</button>
+          <button id="loadFoldersBtn" class="secondary" disabled>Load Public Folders</button>
+        </div>
+        <ul id="folderList" class="folder-list">
+          <li>Login to load folders.</li>
+        </ul>
+      </section>
+
+      <section class="panel panel-log">
+        <h2>Debug Log</h2>
+        <pre id="logOutput">Waiting for auth bootstrap…</pre>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
+

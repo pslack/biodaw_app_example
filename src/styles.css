@@ -1,0 +1,180 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #0f1115;
+  color: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top right, rgba(0, 255, 136, 0.08), transparent 28%),
+    linear-gradient(180deg, #10131a 0%, #090b10 100%);
+}
+
+button {
+  font: inherit;
+}
+
+.app-shell {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 40px 20px 56px;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 12px;
+  color: #00ff88;
+}
+
+h1,
+h2 {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2rem, 3vw, 3.25rem);
+}
+
+h2 {
+  font-size: 1.1rem;
+  margin-bottom: 14px;
+}
+
+.subcopy {
+  margin: 12px 0 0;
+  max-width: 620px;
+  color: #aab4c3;
+  line-height: 1.5;
+}
+
+.auth-actions,
+.button-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.primary,
+.secondary {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.primary {
+  background: #00ff88;
+  color: #07150f;
+  font-weight: 700;
+}
+
+.secondary {
+  background: #1a2230;
+  border-color: #2f3d54;
+  color: #f5f7fb;
+}
+
+.primary:disabled,
+.secondary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.primary:hover:not(:disabled),
+.secondary:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.panel-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.panel {
+  background: rgba(12, 16, 24, 0.92);
+  border: 1px solid #1f2937;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.28);
+}
+
+.details {
+  display: grid;
+  gap: 12px;
+  margin: 16px 0 0;
+}
+
+.details div {
+  display: grid;
+  gap: 4px;
+}
+
+.details dt {
+  color: #8ea0b8;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.details dd {
+  margin: 0;
+  font-size: 15px;
+}
+
+#authStatus {
+  margin: 0;
+  color: #dbe7ff;
+}
+
+.folder-list {
+  margin: 16px 0 0;
+  padding-left: 20px;
+  color: #dbe7ff;
+}
+
+.folder-list li + li {
+  margin-top: 8px;
+}
+
+.panel-log pre {
+  margin: 0;
+  min-height: 240px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: #05070b;
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid #1b2330;
+  color: #8cf5c2;
+  overflow: auto;
+}
+
+@media (min-width: 860px) {
+  .panel-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .panel-log {
+    grid-column: 1 / -1;
+  }
+}
+

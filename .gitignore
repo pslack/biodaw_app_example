@@ -1,0 +1,94 @@
+# .gitignore for C++ + Vite (Node) project (CLion / macOS)
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / Vite
+node_modules/
+dist/
+dist-sdk/
+.vite/
+public/build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+.cache/
+.env
+.env.*.local
+
+# Build directories (CMake / common)
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+out/
+
+# C/C++ artifacts
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+*.exe
+*.elf
+*.app
+*.gch
+*.pch
+*.ilk
+*.pdb
+
+# IDEs / editors
+.idea/
+*.iml
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# CLion specific
+cmake-build-*/
+workspace.xml
+*.user
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+*~
+.*.swp
+
+# Coverage / test
+coverage/
+*.lcov
+pytest_cache/
+.pytest_cache/
+
+# Languages often present in mixed repos
+# Python
+__pycache__/
+*.py[cod]
+# Java
+*.class
+target/
+*.jar
+# C#
+bin/
+obj/
+*.user
+*.suo
+
+# Archives / packaged files
+*.zip
+*.tar.gz
+*.tgz
+
+# Misc
+coverage/
+.env.local
+.playwright-mcp
