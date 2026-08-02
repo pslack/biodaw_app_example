@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "biodaw": "http://devpoint.medimuse.io/biodaw-1.0.1.tgz",
+    "biodaw": "https://devpoint.medimuse.io/biodaw-1.0.1.tgz",
     "keycloak-js": "^26.2.3"
   },
   "devDependencies": {
