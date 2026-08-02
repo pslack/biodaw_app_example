@@ -70,6 +70,21 @@ npm run build
 
 ---
 
+## GitHub Actions
+
+- **Build** workflow: manually run from Actions tab using **Build** (`workflow_dispatch`).
+- **Deploy Pages** workflow: can be manually run and also deploys automatically on pushes to `main`.
+
+---
+
+## GitHub Pages
+
+After the **Deploy Pages** workflow succeeds, the sample app is available at:
+
+`https://<your-github-user-or-org>.github.io/biodaw_app_example/`
+
+---
+
 ## Configure Keycloak
 
 Edit `src/keycloakConfig.js` if your Keycloak deployment differs from the current BioDAW login environment.
@@ -92,5 +107,4 @@ Then copy the logic from `src/main.js`:
 - call `HeadlessAPI.MediMuse.setTokenProvider(...)`
 - log the user in
 - call Medimuse API methods from your own UI
-
 
