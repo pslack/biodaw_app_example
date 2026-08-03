@@ -121,7 +121,7 @@ async function initializeAuth() {
       onLoad: 'check-sso',
       checkLoginIframe: false,
       pkceMethod: 'S256',
-      silentCheckSsoRedirectUri: `${window.location.origin}/silent-check-sso.html`
+      silentCheckSsoRedirectUri: `${window.location.origin}${window.location.pathname.replace(/\/[^/]*$/, '')}/silent-check-sso.html`
     });
 
     if (!authenticated) {
@@ -151,7 +151,7 @@ loginBtn.addEventListener('click', async () => {
 
 logoutBtn.addEventListener('click', async () => {
   log('Logging out and returning to the sample shell.');
-  await keycloak.logout({ redirectUri: window.location.origin });
+  await keycloak.logout({ redirectUri: window.location.href });
 });
 
 createSessionBtn.addEventListener('click', async () => {
