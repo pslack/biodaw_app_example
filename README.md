@@ -6,7 +6,7 @@ This sample is a minimal external UI shell for developers who only need:
 - bearer token wiring into the BioDAW SDK
 - access to Medimuse backend methods through `HeadlessAPI.MediMuse`
 
-It intentionally does **not** boot the BioDAW Engine or use `BioDAW_UI.js`.
+It intentionally does **not** boot the BioDAW Engine.
 
 ---
 
@@ -98,7 +98,7 @@ By default it uses the same values as the main BioDAW login flow.
 In your own Vite app, install:
 
 ```bash
-npm install biodaw keycloak-js
+npm install https://devpoint.medimuse.io/biodaw-1.0.1.tgz keycloak-js
 ```
 
 Then copy the logic from `src/main.js`:
